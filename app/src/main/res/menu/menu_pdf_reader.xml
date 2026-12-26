@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_star_doc"
+        android:icon="@drawable/ic_star_outline"
+        android:title="@string/menu_star_doc"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_sign_pdf"
+        android:title="@string/tool_sign_pdf"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_print_pdf"
+        android:title="@string/menu_print_pdf"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_share_pdf"
+        android:title="@string/menu_share_pdf"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_doc_info"
+        android:title="@string/menu_doc_info"
+        app:showAsAction="never" />
+</menu>

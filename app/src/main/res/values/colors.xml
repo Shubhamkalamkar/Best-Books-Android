@@ -1,10 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="purple_200">#FFBB86FC</color>
-    <color name="purple_500">#1945E6</color>
-    <color name="purple_700">#FF3700B3</color>
-    <color name="teal_200">#FF03DAC5</color>
-    <color name="teal_700">#FF018786</color>
+    <color name="brand_primary">#D9383A</color>
+    <color name="brand_primary_dark">#B91C1C</color>
+    <color name="brand_primary_light">#F87171</color>
+    <color name="brand_secondary">#2563EB</color>
+
+    <color name="surface_bg">#F8FAFC</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_stroke">#E2E8F0</color>
+    <color name="reader_canvas">#E2E8F0</color>
+
+    <color name="pdf_badge_bg">#FEE2E2</color>
+    <color name="pdf_accent">#DC2626</color>
+    <color name="text_badge_bg">#CCFBF1</color>
+    <color name="text_accent">#0D9488</color>
+    <color name="tool_blue_bg">#DBEAFE</color>
+    <color name="tool_blue">#2563EB</color>
+    <color name="tool_amber_bg">#FFEDD5</color>
+    <color name="tool_amber">#EA580C</color>
+
+    <color name="star_active">#F59E0B</color>
+    <color name="star_inactive">#94A3B8</color>
+
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 </resources>

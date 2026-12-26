@@ -1,3 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">BestBooks</string>
+    <string name="app_name">PDF Suite</string>
+    <string name="splash_title">PDF Suite: Reader, Sign &amp; Docs</string>
+    <string name="toolbar_title">PDF Suite</string>
+    <string name="toolbar_subtitle">Reader, Sign &amp; Docs • Offline</string>
+    <string name="splash_subtitle">Fast, Clean &amp; 100% Offline</string>
+
+    <string name="nav_recent">Recent</string>
+    <string name="nav_starred">Starred</string>
+    <string name="nav_tools">Tools</string>
+
+    <string name="search_hint">Search documents…</string>
+    <string name="filter_all">All</string>
+    <string name="filter_pdf">PDF</string>
+    <string name="filter_text">Text</string>
+
+    <string name="recent_documents">Recent Documents</string>
+    <string name="starred_documents">Starred Documents</string>
+    <string name="tools_title">Document Tools</string>
+    <string name="tools_subtitle">100% offline utilities running locally on your device</string>
+
+    <string name="open_file">Open File</string>
+    <string name="open_pdf_file">Open Document</string>
+    <string name="empty_title">No Documents Yet</string>
+    <string name="empty_subtitle">Open any PDF, TXT, CSV, or Markdown file from your phone, or create a new PDF from the Tools tab.</string>
+    <string name="empty_starred_title">No Starred Documents</string>
+    <string name="empty_starred_subtitle">Tap the star icon on any document to keep it pinned here for quick access.</string>
+    <string name="empty_search_title">No Matching Files</string>
+    <string name="empty_search_subtitle">Try a different search term or filter.</string>
+
+    <string name="tool_images_to_pdf">Images to PDF</string>
+    <string name="tool_images_to_pdf_desc">Combine photos or scans into a multi-page PDF</string>
+    <string name="tool_text_to_pdf">Text to PDF</string>
+    <string name="tool_text_to_pdf_desc">Write or paste notes and save as a clean PDF</string>
+    <string name="tool_split_pdf">Extract PDF Pages</string>
+    <string name="tool_split_pdf_desc">Save a selected page range as a new PDF</string>
+    <string name="tool_open_text">Text / JSON / XML</string>
+    <string name="tool_open_text_desc">Read .json, .xml, .txt, .csv, .md &amp; code files</string>
+    <string name="tool_open_pdf">Open PDF</string>
+    <string name="tool_open_pdf_desc">Browse and read PDF files from your device</string>
+
+    <string name="menu_open_pdf">Open File</string>
+    <string name="menu_clear_recents">Clear Recent List</string>
+    <string name="menu_about">About &amp; Privacy</string>
+    <string name="clear_recents_title">Clear Recent Documents?</string>
+    <string name="clear_recents_message">This only removes entries from your recent list. Your actual files will not be deleted.</string>
+    <string name="clear">Clear</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="create">Create</string>
+    <string name="extract">Extract</string>
+    <string name="about_title">About &amp; Privacy</string>
+    <string name="about_message" formatted="false">PDF Suite: Reader, Sign &amp; Docs is a 100% offline document suite.\n\n• Opens PDF, Word, Excel (.xlsx/.xls), PowerPoint, CSV/TSV, JSON, XML, Markdown, TXT, and code files directly from your device.\n• Sign, scan, merge, split, organize, annotate, and convert PDFs with no watermark.\n• Never uploads, collects, or shares your files or personal data.\n\nDeveloper: shubhamkalamkar\nContact: shubhamkalamkar0101@gmail.com</string>
+    <string name="view_privacy_policy">Privacy Policy</string>
+    <string name="privacy_policy_title">Privacy Policy</string>
+    <string name="privacy_policy_full" formatted="false">shubhamkalamkar built the PDF Suite: Reader, Sign &amp; Docs app as a Free app. This SERVICE is provided by shubhamkalamkar at no cost and is intended for use as is.\n\nI do not collect, store, sell, or share your personal information or documents with any third party.\n\nINFORMATION COLLECTION, PERMISSIONS, AND USE\nPDF Suite: Reader, Sign &amp; Docs works 100% offline directly on your device.\n• No Internet Permission: The app does not request INTERNET or ACCESS_NETWORK_STATE permissions. Your files, signatures, and notes never leave your device.\n• No Broad Storage Permission: Files are accessed only when you choose them through Android\'s file picker or Open with / Share (temporary per-file read access).\n• No Camera Runtime Permission: Scan to PDF launches your device\'s built-in Camera app via a temporary cache URI.\n• No Account, Ads, or Tracking: No sign-in, Firebase, analytics, or advertising SDKs are included.\n\nLOCAL DATA STORAGE\nAll app data stays strictly on your device:\n• Recent &amp; Starred list, metadata, and last-read page position (SharedPreferences, up to 60 items).\n• Local cached copies (recent_docs/, max 40 MB/file, 150 MB total) for documents opened from external apps with temporary access, so they reopen from Recents. Removing from Recents or clearing the list deletes the cached copy.\n• Optional saved signature (saved_signature.png) in app-private storage if you enable reuse.\n• Temporary camera scans and offline document preview HTML (office_preview.html is deleted when closed).\n• Exported PDFs/TXT are saved only where you choose; PDF to Images writes PNGs to Pictures/PDFSuite.\n• Delete from Phone permanently deletes the original file only after you confirm.\n\nNote: Standard Android device backup may include app preferences if Auto Backup is enabled in your device settings.\n\nDOCUMENT PREVIEW, TTS, PRINT &amp; SHARE\nOffice and CSV/TSV previews run offline in WebView with network loading blocked. Read Aloud uses your device\'s built-in Text-to-Speech locally. Print and Share run only when you explicitly tap them.\n\nLOG DATA\nThe app does not collect log data, analytics, crash telemetry, or advertising identifiers.\n\nCHILDREN\'S PRIVACY\nNo personal information from users of any age is knowingly collected or stored by the developer.\n\nCHANGES TO THIS PRIVACY POLICY\nThis policy may be updated from time to time by posting the updated version here.\nEffective as of: 2026-12-26 (Last updated: 2026-12-26).\n\nCONTACT US\nFor questions or suggestions, contact: shubhamkalamkar0101@gmail.com</string>
+    <string name="remove_from_recents">Remove from recents</string>
+    <string name="toggle_star">Toggle star</string>
+    <string name="pdf_open_error">Could not open this document. It may be moved, corrupted, or password-protected.</string>
+
+    <string name="menu_share_pdf">Share</string>
+    <string name="menu_print_pdf">Print</string>
+    <string name="menu_night_mode">Night Reading Mode</string>
+    <string name="menu_star_doc">Bookmark / Star</string>
+    <string name="menu_doc_info">Document Info</string>
+    <string name="doc_info_title">Document Info</string>
+    <string name="page_indicator">Page %1$d / %2$d</string>
+    <string name="jump_to_page">Jump to Page</string>
+    <string name="jump_page_hint">Enter page number (1 - %1$d)</string>
+    <string name="go">Go</string>
+    <string name="invalid_page">Enter a valid page between 1 and %1$d</string>
+    <string name="pages_count">%1$d pages</string>
+    <string name="text_doc_label">Text File</string>
+    <string name="unknown_size">Unknown size</string>
+    <string name="zoom_in">Zoom in</string>
+    <string name="zoom_out">Zoom out</string>
+    <string name="share_chooser_title">Share via</string>
+    <string name="share_error">Unable to share this document.</string>
+    <string name="print_error">Unable to print this PDF.</string>
+
+    <string name="text_to_pdf_title">Text to PDF</string>
+    <string name="doc_title_hint">Document Title (optional)</string>
+    <string name="doc_body_hint">Write or paste your notes here…</string>
+    <string name="font_size_label">Font Size:</string>
+    <string name="font_small">Small</string>
+    <string name="font_medium">Medium</string>
+    <string name="font_large">Large</string>
+    <string name="save_as_pdf">Save as PDF</string>
+    <string name="empty_text_error">Please enter some text first.</string>
+    <string name="pdf_created_success">PDF saved successfully!</string>
+    <string name="pdf_create_error">Could not create PDF. Please try again.</string>
+    <string name="creating_pdf">Creating PDF…</string>
+
+    <string name="split_pdf_title">Extract PDF Pages</string>
+    <string name="split_range_message">Total pages: %1$d\nChoose page range to extract:</string>
+    <string name="from_page_hint">From page (1)</string>
+    <string name="to_page_hint">To page (%1$d)</string>
+    <string name="invalid_page_range">Please enter a valid page range (1 to %1$d).</string>
+
+    <string name="export_as_pdf">Export as PDF</string>
+    <string name="text_load_error">Could not read this text file.</string>
+    <string name="text_stats">%1$d lines • %2$d words</string>
+
+    <string name="hud_pages">Pages</string>
+    <string name="hud_rotate">Rotate</string>
+    <string name="hud_paging">Swipe</string>
+    <string name="hud_scroll">Scroll</string>
+    <string name="hud_night">Night</string>
+    <string name="zoom_percent">%1$d%%</string>
+    <string name="page_grid_title">All Pages (%1$d)</string>
+
+    <string name="tool_merge_pdf">Merge PDFs</string>
+    <string name="tool_merge_pdf_desc">Combine 2 or more PDFs into one file</string>
+    <string name="tool_sign_pdf">Sign PDF</string>
+    <string name="tool_sign_pdf_desc">Draw your signature and stamp it on any page</string>
+    <string name="tool_watermark_pdf">Add Watermark</string>
+    <string name="tool_watermark_pdf_desc">Stamp custom text across all PDF pages</string>
+    <string name="tool_compress_pdf">Compress PDF</string>
+    <string name="tool_compress_pdf_desc">Reduce file size for easier sharing</string>
+    <string name="tool_pdf_to_images">PDF to Images</string>
+    <string name="tool_pdf_to_images_desc">Export PDF pages as PNG images to Gallery</string>
+
+    <string name="draw_signature_hint">Draw your signature below:</string>
+    <string name="sign_page_hint">Page number (1 - %1$d)</string>
+    <string name="sign_empty_error">Please draw a signature first.</string>
+    <string name="watermark_title">Add Watermark</string>
+    <string name="watermark_hint">Watermark text (e.g. CONFIDENTIAL)</string>
+    <string name="watermark_empty_error">Please enter watermark text.</string>
+    <string name="compress_title">Compress PDF</string>
+    <string name="compress_message">Choose output quality:</string>
+    <string name="compress_high">Standard Quality (Smaller reduction)</string>
+    <string name="compress_medium">Balanced (Recommended)</string>
+    <string name="compress_low">Compact (Smallest file size)</string>
+    <string name="merge_min_error">Please select at least 2 PDF files to merge.</string>
+    <string name="processing_pdf">Processing PDF…</string>
+    <string name="pdf_to_img_success">Saved %1$d pages to Pictures/PDFSuite!</string>
+    <string name="sort_newest">Newest First</string>
+    <string name="sort_name">Name (A–Z)</string>
+    <string name="sort_size">Largest First</string>
+    <string name="menu_sort">Sort</string>
+
+    <string name="filter_office">Office</string>
+    <string name="menu_read_aloud">Read Aloud</string>
+    <string name="tts_started">Reading aloud…</string>
+    <string name="tts_stopped">Stopped reading</string>
+    <string name="tts_unavailable">Text-to-Speech unavailable for this document.</string>
+    <string name="office_load_error">Could not open this Office document.</string>
+    <string name="office_empty_doc">No readable text found in this document.</string>
+
+    <string name="tool_camera_scan">Scan to PDF</string>
+    <string name="tool_camera_scan_desc">Capture a photo with Camera and save as PDF</string>
+    <string name="tool_organize_pdf">Organize Pages</string>
+    <string name="tool_organize_pdf_desc">Reorder or delete pages inside any PDF</string>
+    <string name="tool_annotate_pdf">Annotate / Draw</string>
+    <string name="tool_annotate_pdf_desc">Draw, markup, or highlight directly on PDF pages</string>
+    <string name="tool_open_office">Word / Excel / PPT</string>
+    <string name="tool_open_office_desc">Read .docx, .xlsx, .pptx files &amp; export to PDF</string>
+
+    <string name="scan_filter_title">Choose Scan Filter</string>
+    <string name="scan_filter_original">Original Color</string>
+    <string name="scan_filter_bw">B&amp;W Document Scan</string>
+    <string name="scan_filter_gray">Grayscale</string>
+    <string name="scan_filter_contrast">High Contrast</string>
+
+    <string name="save_organized_pdf">Save Organized PDF</string>
+    <string name="organizer_page_label">Original Page %1$d</string>
+    <string name="organizer_empty_error">At least one page is required.</string>
+    <string name="organizer_min_one">Cannot delete the last remaining page.</string>
+    <string name="annotate_empty_error">Draw or highlight something on the page first.</string>
+    <string name="save_as_txt">Save as .txt</string>
+    <string name="txt_created_success">Text file saved!</string>
+    <string name="camera_error">Unable to launch camera.</string>
+
+    <string name="doc_info_format">Format</string>
+    <string name="doc_info_pages">Pages / Details</string>
+    <string name="doc_info_size">File Size</string>
+    <string name="doc_info_opened">Last Opened</string>
+    <string name="doc_info_source">Location</string>
+    <string name="close">Close</string>
+
+    <string name="remove_dialog_title">Remove Document</string>
+    <string name="remove_dialog_message">Remove "%1$s" from your recent list, or permanently delete the file from your phone?</string>
+    <string name="remove_recent_only">Remove from Recents</string>
+    <string name="delete_from_device">Delete from Phone</string>
+    <string name="delete_device_success">File deleted from phone.</string>
+    <string name="delete_cached_success">Removed cached copy from PDF Suite. Original file was not changed.</string>
+    <string name="delete_device_unsupported">Your phone storage provider did not allow deleting this file directly. Removed from Recents instead.</string>
+
+    <string name="sign_studio_title">Sign PDF Studio</string>
+    <string name="sign_draw_btn">Draw Sign</string>
+    <string name="sign_use_saved">Saved Sign</string>
+    <string name="sign_add_date">Add Date</string>
+    <string name="sign_size_label">Size</string>
+    <string name="sign_drag_hint">Drag signature anywhere on the page • Adjust size below</string>
+    <string name="sign_no_saved">No saved signature yet. Tap Draw Sign first.</string>
+    <string name="sign_place_first">Draw or select a signature first.</string>
+    <string name="menu_format_toggle">Pretty / Raw</string>
+    <string name="format_pretty_on">Formatted view</string>
+    <string name="format_raw_on">Raw view</string>
+    <string name="unsupported_file_type">This file format is not supported by PDF Suite.</string>
+    <string name="sign_save_for_later">Remember signature for reuse</string>
 </resources>
